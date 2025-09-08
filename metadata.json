@@ -1,0 +1,5 @@
+{
+  "name": "AI Weather Translator",
+  "description": "A sleek, modern weather application powered by the Gemini API. It fetches current weather data for any city and provides instant translation of the conditions into Arabic.",
+  "requestFramePermissions": []
+}
